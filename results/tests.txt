@@ -1,0 +1,64 @@
+N=1000: seed=42, build=0.001s, components=0.000s
+  start=goal   start=0 goal=0 UCS    expected=valid route actual=valid route, depth 0 cost 0 PASS
+  start=goal   start=0 goal=0 BFS    expected=valid route actual=valid route, depth 0 cost 0 PASS
+  start=goal   start=0 goal=0 IDDFS  expected=valid route actual=valid route, depth 0 cost 0 PASS
+  best         start=0 goal=341 UCS    expected=valid route actual=valid route, depth 5 cost 24 PASS
+  best         start=0 goal=341 BFS    expected=valid route actual=valid route, depth 5 cost 24 PASS
+  best         start=0 goal=341 IDDFS  expected=valid route actual=valid route, depth 5 cost 24 PASS
+  average      start=0 goal=995 UCS    expected=valid route actual=valid route, depth 5 cost 27 PASS
+  average      start=0 goal=995 BFS    expected=valid route actual=valid route, depth 5 cost 27 PASS
+  average      start=0 goal=995 IDDFS  expected=valid route actual=valid route, depth 5 cost 27 PASS
+  worst        start=0 goal=999 UCS    expected=valid route actual=valid route, depth 5 cost 18 PASS
+  worst        start=0 goal=999 BFS    expected=valid route actual=valid route, depth 5 cost 18 PASS
+  worst        start=0 goal=999 IDDFS  expected=valid route actual=valid route, depth 5 cost 18 PASS
+  unreachable  start=0 goal=1000 UCS    expected=no route actual=no route PASS
+  unreachable  start=0 goal=1000 BFS    expected=no route actual=no route PASS
+  unreachable  start=0 goal=1000 IDDFS  expected=no route actual=no route PASS
+N=10000: seed=42, build=0.006s, components=0.001s
+  start=goal   start=0 goal=0 UCS    expected=valid route actual=valid route, depth 0 cost 0 PASS
+  start=goal   start=0 goal=0 BFS    expected=valid route actual=valid route, depth 0 cost 0 PASS
+  start=goal   start=0 goal=0 IDDFS  expected=valid route actual=valid route, depth 0 cost 0 PASS
+  best         start=0 goal=5461 UCS    expected=valid route actual=valid route, depth 7 cost 35 PASS
+  best         start=0 goal=5461 BFS    expected=valid route actual=valid route, depth 7 cost 35 PASS
+  best         start=0 goal=5461 IDDFS  expected=valid route actual=valid route, depth 7 cost 35 PASS
+  average      start=0 goal=6373 UCS    expected=valid route actual=valid route, depth 7 cost 29 PASS
+  average      start=0 goal=6373 BFS    expected=valid route actual=valid route, depth 7 cost 29 PASS
+  average      start=0 goal=6373 IDDFS  expected=valid route actual=valid route, depth 7 cost 29 PASS
+  worst        start=0 goal=9999 UCS    expected=valid route actual=valid route, depth 7 cost 43 PASS
+  worst        start=0 goal=9999 BFS    expected=valid route actual=valid route, depth 7 cost 43 PASS
+  worst        start=0 goal=9999 IDDFS  expected=valid route actual=valid route, depth 7 cost 43 PASS
+  unreachable  start=0 goal=10000 UCS    expected=no route actual=no route PASS
+  unreachable  start=0 goal=10000 BFS    expected=no route actual=no route PASS
+  unreachable  start=0 goal=10000 IDDFS  expected=no route actual=no route PASS
+N=100000: seed=42, build=0.091s, components=0.013s
+  start=goal   start=0 goal=0 UCS    expected=valid route actual=valid route, depth 0 cost 0 PASS
+  start=goal   start=0 goal=0 BFS    expected=valid route actual=valid route, depth 0 cost 0 PASS
+  start=goal   start=0 goal=0 IDDFS  expected=valid route actual=valid route, depth 0 cost 0 PASS
+  best         start=0 goal=87381 UCS    expected=valid route actual=valid route, depth 9 cost 38 PASS
+  best         start=0 goal=87381 BFS    expected=valid route actual=valid route, depth 9 cost 38 PASS
+  best         start=0 goal=87381 IDDFS  expected=valid route actual=valid route, depth 9 cost 38 PASS
+  average      start=0 goal=97857 UCS    expected=valid route actual=valid route, depth 9 cost 57 PASS
+  average      start=0 goal=97857 BFS    expected=valid route actual=valid route, depth 9 cost 57 PASS
+  average      start=0 goal=97857 IDDFS  expected=valid route actual=valid route, depth 9 cost 57 PASS
+  worst        start=0 goal=99999 UCS    expected=valid route actual=valid route, depth 9 cost 39 PASS
+  worst        start=0 goal=99999 BFS    expected=valid route actual=valid route, depth 9 cost 39 PASS
+  worst        start=0 goal=99999 IDDFS  expected=valid route actual=valid route, depth 9 cost 39 PASS
+  unreachable  start=0 goal=100000 UCS    expected=no route actual=no route PASS
+  unreachable  start=0 goal=100000 BFS    expected=no route actual=no route PASS
+  unreachable  start=0 goal=100000 IDDFS  expected=no route actual=no route PASS
+N=1000000: seed=42, build=0.825s, components=0.147s
+  start=goal   start=0 goal=0 UCS    expected=valid route actual=valid route, depth 0 cost 0 PASS
+  start=goal   start=0 goal=0 BFS    expected=valid route actual=valid route, depth 0 cost 0 PASS
+  start=goal   start=0 goal=0 IDDFS  expected=valid route actual=valid route, depth 0 cost 0 PASS
+  best         start=0 goal=349525 UCS    expected=valid route actual=valid route, depth 10 cost 42 PASS
+  best         start=0 goal=349525 BFS    expected=valid route actual=valid route, depth 10 cost 42 PASS
+  best         start=0 goal=349525 IDDFS  expected=valid route actual=valid route, depth 10 cost 42 PASS
+  average      start=0 goal=466264 UCS    expected=valid route actual=valid route, depth 10 cost 41 PASS
+  average      start=0 goal=466264 BFS    expected=valid route actual=valid route, depth 10 cost 41 PASS
+  average      start=0 goal=466264 IDDFS  expected=valid route actual=valid route, depth 10 cost 41 PASS
+  worst        start=0 goal=999999 UCS    expected=valid route actual=valid route, depth 10 cost 41 PASS
+  worst        start=0 goal=999999 BFS    expected=valid route actual=valid route, depth 10 cost 41 PASS
+  worst        start=0 goal=999999 IDDFS  expected=valid route actual=valid route, depth 10 cost 41 PASS
+  unreachable  start=0 goal=1000000 UCS    expected=no route actual=no route PASS
+  unreachable  start=0 goal=1000000 BFS    expected=no route actual=no route PASS
+  unreachable  start=0 goal=1000000 IDDFS  expected=no route actual=no route PASS

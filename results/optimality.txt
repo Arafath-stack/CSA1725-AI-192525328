@@ -1,0 +1,2 @@
+BFS: sub-optimal in 79/200 random pairs, mean extra time 7.5%, max 24.4%
+IDDFS: sub-optimal in 79/200 random pairs, mean extra time 7.5%, max 24.4%

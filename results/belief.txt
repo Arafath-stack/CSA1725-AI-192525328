@@ -1,0 +1,5 @@
+free junctions=32 seed=42, 10 trials per k
+k | no-sensor plan, beliefs | sensor plan, beliefs
+2 | 7.1, 283.8 | 6.3, 24.1
+4 | 11.0, 18356.2 | 8.0, 32.6
+8 | 12.9, 663899.2 | 9.3, 34.3
